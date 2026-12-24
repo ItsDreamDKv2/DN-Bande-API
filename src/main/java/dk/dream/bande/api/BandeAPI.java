@@ -16,6 +16,10 @@ public interface BandeAPI {
 
     boolean hasBande(UUID uuid);
 
+    boolean hasBandehus(UUID uuid);
+
+    boolean hasBandehus(String bandeName);
+
     int getBandeId(UUID uuid);
 
     int getBandeId(String bandeName);
